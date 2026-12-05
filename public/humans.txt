@@ -3,9 +3,9 @@
 
 # TEAM
 
-    Nishant Srivastava -- Android Engineer -- @nisrulz
+    Nishant Srivastava -- Senior Android Engineer -- @nisrulz
 
 # TECHNOLOGY COLOPHON
 
     HTML5, CSS3
-    jQuery, Modernizr, VueJs
+    Vue.js, Bulma CSS

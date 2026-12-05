@@ -1,78 +1,81 @@
 <div align="center">
-  <img src="img/banner.png" alt="App Privacy Policy Generator">
+  <img src="img/hero.jpg" alt="App Privacy Policy Generator">
 </div>
 
 <div align="center"><strong>
-  <em>A simple web app to generate a generic privacy policy for your Android/iOS apps</em>
+  <em>A free, open-source web app to generate privacy policies and terms & conditions for your Android, iOS, KaiOS, and Web apps.</em>
 </strong><br>
-<a href="https://app-privacy-policy-generator.nisrulz.com/">Click here to access the webapp online</a></div>
+<a href="https://app-privacy-policy-generator.nisrulz.com/">Web App</a> /
+<a href="https://app-privacy-policy-generator.nisrulz.com/reviews.html" target="_blank" rel="noopener noreferrer">Reviews</a> /
+<a href="https://ko-fi.com/A443EQ6" target="_blank" rel="noopener noreferrer">Buy me a Coffee</a>
+</div>
 
 <br>
 
-<div align="center"><a href="https://www.androiddevdigest.com/digest-133/">
-  <img src="https://img.shields.io/badge/AndroidDev%20Digest-%23133-blue.svg" alt="AndroidDevDigest">
-</a><a href="https://github.com/nisrulz/app-privacy-policy-generator">
+<div align="center">
+  <a href="https://mailchi.mp/kotlinweekly/kotlin-weekly-469#:~:text=app%2Dprivacy%2Dpolicy%2Dgenerator"><img src="https://img.shields.io/badge/Kotlin_Weekly-%23469-9d2beb?logo=kotlin&amp;logoColor=white" alt="Kotlin Weekly Newsletter Issue #469"></a><a href="https://github.com/nisrulz/app-privacy-policy-generator">
   <img src="https://img.shields.io/github/stars/nisrulz/app-privacy-policy-generator.svg?style=social&amp;label=Star" alt="GitHub stars">
 </a> <a href="https://github.com/nisrulz/app-privacy-policy-generator/fork">
   <img src="https://img.shields.io/github/forks/nisrulz/app-privacy-policy-generator.svg?style=social&amp;label=Fork" alt="GitHub forks">
-</a> <a href="https://github.com/nisrulz/app-privacy-policy-generator">
-  <img src="https://img.shields.io/github/watchers/nisrulz/app-privacy-policy-generator.svg?style=social&amp;label=Watch" alt="GitHub watchers">
-</a> <a href="https://github.com/nisrulz/app-privacy-policy-generator">
-  <img src="https://img.shields.io/github/followers/nisrulz.svg?style=social&amp;label=Follow" alt="GitHub followers">
-</a><a href="https://twitter.com/nisrulz">
-  <img src="https://img.shields.io/twitter/follow/nisrulz.svg?style=social" alt="Twitter Follow">
 </a>
 
-<a href="https://www.buymeacoffee.com/nisrulz" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+[![Deploy to Production](https://github.com/nisrulz/app-privacy-policy-generator/actions/workflows/firebase-hosting-merge.yml/badge.svg)](https://github.com/nisrulz/app-privacy-policy-generator/actions/workflows/firebase-hosting-merge.yml) [![Deploy to Firebase Hosting on PR](https://github.com/nisrulz/app-privacy-policy-generator/actions/workflows/firebase-hosting-pull-request.yml/badge.svg)](https://github.com/nisrulz/app-privacy-policy-generator/actions/workflows/firebase-hosting-pull-request.yml)
+
+<img src="img/lighthouse.png" alt="Lighthouse Scores" width="480">
 
 </div>
 
-# Contribution
+## What it does
 
-[Read the dev docs](dev-doc.md) to
+Fill out the wizard, select the data your app collects, and generate a privacy policy or Terms & Conditions. Choose Simple, No Tracking, or GDPR. The text adapts to mobile, web, or combined platforms. You can also set the age of consent, AI disclosure, location tracking, and PII fields. Export the result as a preview, HTML, or Markdown file. The app also works offline as a PWA.
 
-- [Add a new 3rd party service to the web app](https://github.com/nisrulz/app-privacy-policy-generator/blob/master/dev-doc.md#contributing-more-3rd-party-services-links)
-- [Add a new template for Privacy Policy or Terms & Conditions](https://github.com/nisrulz/app-privacy-policy-generator/blob/master/dev-doc.md#development)
-- [Update the web app for new features/bugfixes](https://github.com/nisrulz/app-privacy-policy-generator/blob/master/dev-doc.md#development)
+## Quick Start
 
-# Pull Requests
+```sh
+make format
+make check
+make serve
+```
 
-I welcome and encourage all pull requests. It usually will take me within 24-48 hours to respond to any issue or request. Here are some basic rules to follow to ensure timely addition of your request:
+Requires [Go](https://go.dev/dl/) 1.25 or later.
 
-1. If its a feature, bugfix, or anything please only change code to what you specify.
-2. Please keep PR titles easy to read and descriptive of changes, this will make them easier to merge :)
-3. Pull requests _must_ be made against `develop` branch. Any other branch (unless specified by the maintainers) will get rejected.
-4. Check for existing [issues](https://github.com/nisrulz/app-privacy-policy-generator/issues) first, before filing an issue.
-5. Have fun!
+## Docs
 
-# Author & Contributors
+| Doc | What's in it |
+| ----- | ------------- |
+| [Development](docs/development.md) | Tech stack, build, serve locally, deploy |
+| [Localization](docs/localization.md) | Add a new language translation |
+| [AGENTS.md](AGENTS.md) | AI agent conventions and project layout |
 
-This project was created by [Nishant Srivastava](https://github.com/nisrulz/nisrulz.github.io#nishant-srivastava) but hopefully developed and maintained by many others. See the [the list of contributors here](https://github.com/nisrulz/app-privacy-policy-generator/graphs/contributors).
+## Contributing
 
-# Ways You Can Help/Support this project
+This project accepts **bug fixes only**. This policy helps keep maintenance sustainable and prevents burnout.
 
-- **Star** this repository and tell all your friends about it.
-- **Watch** for new releases to get an update if something happens.
-- [**Open an Issue**](https://github.com/nisrulz/app-privacy-policy-generator/issues/new/choose) if you catch any error in copy text or within the project itself.
-- **Open a Pull Request** to include support for adding more 3rd party service's links or fixes against [existing issues](https://github.com/nisrulz/app-privacy-policy-generator/issues).
+For feature proposals, open an issue first.
 
-- If you can spare a few 💵:
+```sh
+make format
+make check
+make serve        # dev server on :8000
+make check        # Go checks and E2E tests (installs Node dependencies on demand)
+```
 
-  - [Buy me a coffee :coffee:](https://www.buymeacoffee.com/nisrulz) (one-time),
-  - or [Sponsor me on GitHub](https://github.com/sponsors/nisrulz) (recurring monthly).
+## Support
 
-- Tell me you like this project or how it helped you out!
+- [Report bugs](https://github.com/nisrulz/app-privacy-policy-generator/issues/new/choose)
+- [Discussions](https://github.com/nisrulz/app-privacy-policy-generator/discussions)
+- [Leave a review](https://github.com/nisrulz/app-privacy-policy-generator/issues/65)
 
-  - [Comment in the project's guestbook](https://github.com/nisrulz/app-privacy-policy-generator/issues/65) :blush:,
-  - Reach out on [Twitter](https://twitter.com/nisrulz),
-  - or [send a nice email my way](mailto:nisrulz@gmail.com)!
+## Sponsor
 
-Thanks for your interest in this software :heart:
+Servers and maintenance are not free. If this tool helped you out, consider [sponsoring on GitHub](https://github.com/sponsors/nisrulz), [buying me a coffee](https://ko-fi.com/nisrulz), sharing it, or [leaving a review](https://github.com/nisrulz/app-privacy-policy-generator/issues/65).
 
-## Screenshots
+[![sponsoring monthly](img/sponsor_banner.png)](https://github.com/sponsors/nisrulz)
 
-<img src="img/sc_1.png" alt="App Privacy Policy Generator" width=360 /><img src="img/sc_2.png" alt="App Privacy Policy Generator" width=360 /><img src="img/sc_3.png" alt="App Privacy Policy Generator" width=360 />
+## Author
 
-### License
+[Nishant Srivastava](https://github.com/nisrulz) and [contributors](https://github.com/nisrulz/app-privacy-policy-generator/graphs/contributors).
 
-App Privacy Policy Generator is open-source under the GNU Affero General Public License Version 3 (AGPLv3) or any later version. You can [find it in its complete form here](LICENSE.md).
+## License
+
+[AGPLv3](LICENSE)
